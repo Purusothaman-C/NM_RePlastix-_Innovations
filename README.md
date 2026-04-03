@@ -36,7 +36,7 @@ RePlastix is an eco-friendly system designed to recycle plastic waste into susta
 
 ## 👥 Team Members
 
-* **DHanush Kumar S** (Team Lead) - 412323104011
+* **Dhanush Kumar S** (Team Lead) - 412323104011
 * **Purusothaman C** - 412323104039
 * **Purusothkumar R** - 412323104040
 * **Ravinder S** - 412323104042
